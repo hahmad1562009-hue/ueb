@@ -1,0 +1,395 @@
+{
+  "tables": [
+    {
+      "id": "tmJtUxsdHzC",
+      "sdkName": "quizzes",
+      "name": "Quizzes",
+      "primaryFieldId": "fgZFjvxrno5",
+      "fields": [
+        {
+          "id": "fgZFjvxrno5",
+          "sdkName": "title",
+          "definition": {
+            "name": "Title",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "frj7rHemteF",
+          "sdkName": "sectionNumber",
+          "definition": {
+            "name": "Section Number",
+            "type": "number",
+            "template": {
+              "numberFormat": "local",
+              "decimalPlaces": 1
+            }
+          }
+        },
+        {
+          "id": "fpoX3YyhpUg",
+          "sdkName": "bankCode",
+          "definition": {
+            "name": "Bank Code",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "f2rw21jDBsf",
+          "sdkName": "questions",
+          "definition": {
+            "name": "Questions",
+            "type": "linked_record",
+            "template": {
+              "tableId": "taVavXPFLRs",
+              "isInverse": true,
+              "allowMultiple": true,
+              "inverseFieldId": "fso3Vh7iC27"
+            }
+          }
+        },
+        {
+          "id": "f7xaVwbrxDK",
+          "sdkName": "attempts",
+          "definition": {
+            "name": "Attempts",
+            "type": "linked_record",
+            "template": {
+              "tableId": "teX7AVi2bK9",
+              "isInverse": true,
+              "allowMultiple": true,
+              "inverseFieldId": "f3qJzznvLmt"
+            }
+          }
+        },
+        {
+          "id": "fuWZC11AaTk",
+          "sdkName": "reviewList",
+          "definition": {
+            "name": "Review List",
+            "type": "linked_record",
+            "template": {
+              "tableId": "tc2oxBGW7uY",
+              "isInverse": true,
+              "allowMultiple": true,
+              "inverseFieldId": "fiHPRp7Ek3C"
+            }
+          }
+        },
+        {
+          "id": "fit5XLawcN5",
+          "sdkName": "category",
+          "definition": {
+            "name": "Category",
+            "type": "single_select",
+            "template": {
+              "options": [
+                {
+                  "value": "83bL",
+                  "label": "الأقسام الجديدة",
+                  "color": "green"
+                },
+                {
+                  "value": "56ZE",
+                  "label": "الأقسام التي تم استبدالها",
+                  "color": "orange"
+                },
+                {
+                  "value": "mCGY",
+                  "label": "أقسام أخرى",
+                  "color": "gray"
+                }
+              ],
+              "disableColors": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "taVavXPFLRs",
+      "sdkName": "questions",
+      "name": "Questions",
+      "primaryFieldId": "f832VsYZxc8",
+      "fields": [
+        {
+          "id": "f832VsYZxc8",
+          "sdkName": "prompt",
+          "definition": {
+            "name": "Prompt",
+            "type": "long_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fso3Vh7iC27",
+          "sdkName": "quiz",
+          "definition": {
+            "name": "Quiz",
+            "type": "linked_record",
+            "template": {
+              "tableId": "tmJtUxsdHzC",
+              "isInverse": false,
+              "allowMultiple": true,
+              "inverseFieldId": "f2rw21jDBsf"
+            }
+          }
+        },
+        {
+          "id": "fsXM5m6ZVPL",
+          "sdkName": "position",
+          "definition": {
+            "name": "Position",
+            "type": "number",
+            "template": {
+              "numberFormat": "local",
+              "decimalPlaces": 1
+            }
+          }
+        },
+        {
+          "id": "fpUTja7uXzC",
+          "sdkName": "questionType",
+          "definition": {
+            "name": "Question Type",
+            "type": "single_select",
+            "template": {
+              "options": [
+                {
+                  "value": "pKkA",
+                  "label": "تناظر لفظي",
+                  "color": "purple"
+                },
+                {
+                  "value": "xq5i",
+                  "label": "إكمال الجمل",
+                  "color": "orange"
+                },
+                {
+                  "value": "k2w4",
+                  "label": "الخطأ السياقي",
+                  "color": "blue"
+                },
+                {
+                  "value": "iWaJ",
+                  "label": "المفردة الشاذة",
+                  "color": "gray"
+                },
+                {
+                  "value": "mFZq",
+                  "label": "استيعاب المقروء",
+                  "color": "red"
+                }
+              ],
+              "disableColors": false
+            }
+          }
+        },
+        {
+          "id": "f4Qtt7mCwJQ",
+          "sdkName": "passage",
+          "definition": {
+            "name": "Passage",
+            "type": "long_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "faMDqMijP4U",
+          "sdkName": "options",
+          "definition": {
+            "name": "Options",
+            "type": "long_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "f1Uujpg6pgW",
+          "sdkName": "correctAnswer",
+          "definition": {
+            "name": "Correct Answer",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fs8ZRkH5sH8",
+          "sdkName": "note",
+          "definition": {
+            "name": "Note",
+            "type": "long_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "f1KVnLD1ZyQ",
+          "sdkName": "needsCheck",
+          "definition": {
+            "name": "Needs Check",
+            "type": "checkbox",
+            "template": {}
+          }
+        }
+      ]
+    },
+    {
+      "id": "teX7AVi2bK9",
+      "sdkName": "attempts",
+      "name": "Attempts",
+      "primaryFieldId": "fdGqbqP3ZZY",
+      "fields": [
+        {
+          "id": "fdGqbqP3ZZY",
+          "sdkName": "score",
+          "definition": {
+            "name": "Score",
+            "type": "number",
+            "template": {
+              "numberFormat": "local",
+              "decimalPlaces": 1
+            }
+          }
+        },
+        {
+          "id": "f3qJzznvLmt",
+          "sdkName": "quiz",
+          "definition": {
+            "name": "Quiz",
+            "type": "linked_record",
+            "template": {
+              "tableId": "tmJtUxsdHzC",
+              "isInverse": false,
+              "allowMultiple": true,
+              "inverseFieldId": "f7xaVwbrxDK"
+            }
+          }
+        },
+        {
+          "id": "ffiLXy2Vdq7",
+          "sdkName": "student",
+          "definition": {
+            "name": "Student",
+            "type": "user",
+            "template": {
+              "internalOnly": false,
+              "allowMultiple": false,
+              "deleteRowWhenUserDeleted": false
+            }
+          }
+        },
+        {
+          "id": "f8itGU48o7P",
+          "sdkName": "total",
+          "definition": {
+            "name": "Total",
+            "type": "number",
+            "template": {
+              "numberFormat": "local",
+              "decimalPlaces": 1
+            }
+          }
+        },
+        {
+          "id": "fbDTRZsbDqj",
+          "sdkName": "answers",
+          "definition": {
+            "name": "Answers",
+            "type": "long_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fezufFwmFt7",
+          "sdkName": "completedAt",
+          "definition": {
+            "name": "Completed At",
+            "type": "created_at",
+            "template": {
+              "timezone": "",
+              "dateFormat": "local",
+              "timeFormat": "12h",
+              "displayTimeZone": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "tc2oxBGW7uY",
+      "sdkName": "reviewList",
+      "name": "Review List",
+      "primaryFieldId": "f5rPgjTnqsT",
+      "fields": [
+        {
+          "id": "f5rPgjTnqsT",
+          "sdkName": "label",
+          "definition": {
+            "name": "Label",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fn3K7ME49pr",
+          "sdkName": "addedAt",
+          "definition": {
+            "name": "Added At",
+            "type": "created_at",
+            "template": {
+              "timezone": "",
+              "dateFormat": "local",
+              "timeFormat": "12h",
+              "displayTimeZone": false
+            }
+          }
+        },
+        {
+          "id": "fiHPRp7Ek3C",
+          "sdkName": "quiz",
+          "definition": {
+            "name": "Quiz",
+            "type": "linked_record",
+            "template": {
+              "tableId": "tmJtUxsdHzC",
+              "isInverse": false,
+              "allowMultiple": true,
+              "inverseFieldId": "fuWZC11AaTk"
+            }
+          }
+        },
+        {
+          "id": "fkw6bTGzpz1",
+          "sdkName": "student",
+          "definition": {
+            "name": "Student",
+            "type": "user",
+            "template": {
+              "internalOnly": false,
+              "allowMultiple": false,
+              "deleteRowWhenUserDeleted": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "tpSqhR4cvcv",
+      "sdkName": "admins",
+      "name": "Admins",
+      "primaryFieldId": "fnHLnLnztfe",
+      "fields": [
+        {
+          "id": "fnHLnLnztfe",
+          "sdkName": "email",
+          "definition": {
+            "name": "Email",
+            "type": "email",
+            "template": {}
+          }
+        }
+      ]
+    }
+  ]
+}

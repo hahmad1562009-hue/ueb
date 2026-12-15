@@ -1,0 +1,13 @@
+{
+  "project": {
+    "name": "الاختبارات التفاعلية",
+    "basePublicIdentifier": "7fec637b543bed18"
+  },
+  "runtime": "start",
+  "integrations": {
+    "gemini": {
+      "type": "gemini",
+      "connectionId": "svc_601369"
+    }
+  }
+}
